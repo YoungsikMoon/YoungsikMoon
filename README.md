@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **149개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **150개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.11.28**
+목록 기준: **2026.11.29**
 
 ### 기획과 개발
 
@@ -175,7 +175,7 @@ AI 코딩 도구를 익히고 스킬·템플릿으로 작업 흐름을 확장할
 </details>
 
 <details>
-<summary><strong>코드·문서 검색·구조 이해</strong> · 7개</summary>
+<summary><strong>코드·문서 검색·구조 이해</strong> · 8개</summary>
 
 필요한 코드와 문서를 찾고, 시스템 구조·변경 영향을 파악할 때.
 
@@ -188,6 +188,7 @@ AI 코딩 도구를 익히고 스킬·템플릿으로 작업 흐름을 확장할
 | [akb](https://github.com/YoungsikMoon/akb)<br><sub>포크</sub> | 문서·표·파일을 URI 그래프로 연결해 AI 에이전트에 제공하는 지식 저장소·MCP |
 | [PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/YoungsikMoon/PocketFlow-Tutorial-Codebase-Knowledge)<br><sub>포크</sub> | 코드베이스를 분석해 구조와 동작을 설명하는 튜토리얼을 생성하는 도구 |
 | [code_to_tutorial](https://github.com/YoungsikMoon/code_to_tutorial)<br><sub>포크</sub> | 소스 코드를 이해하기 쉬운 튜토리얼로 정리하는 도구 |
+| [codemap](https://github.com/YoungsikMoon/codemap)<br><sub>포크</sub> | 코드 구조·파일 의존성·변경 영향을 한 장의 인터랙티브 HTML 지도로 탐색하는 도구·AI 스킬 |
 
 </details>
 
