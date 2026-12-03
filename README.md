@@ -64,21 +64,25 @@
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.11.29**
+목록 기준: **2026.12.03**
 
 ### 기획과 개발
 
-<details>
-<summary><strong>제품 기획·글쓰기</strong> · 4개</summary>
+개발 작업: [기획·요구사항](#tools-plan) · [AI 개발 환경·활용](#tools-agents) · [코드 이해·검증](#tools-code) · [UI·화면 구현](#tools-ui)
 
-아이디어를 기능·요구사항으로 구체화하거나 설명 문장을 다듬을 때.
+실행과 학습: [자동화·배포·API](#tools-automation) · [로컬 모델·RAG](#tools-models) · [학습·성장](#tools-learning)
+
+<a id="tools-plan"></a>
+
+<details>
+<summary><strong>제품 기획·전략</strong> · 2개 · 개인 구현 포함</summary>
+
+아이디어를 기획 초안으로 구체화하고 고객 탐색·제품 전략·출시 계획을 정리할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [BuildBrief](https://github.com/YoungsikMoon/buildbrief) · [사용하기](https://buildbrief.moon0sik.cloud/)<br><sub>개인 구현</sub> | 아이디어를 기획 초안과 AI 전달문으로 정리하는 상용화 전 프로토타입 |
 | [pm-skills](https://github.com/YoungsikMoon/pm-skills)<br><sub>포크</sub> | 고객 탐색·전략·실행·출시·성장을 지원하는 PM용 에이전트 스킬·플러그인 모음 |
-| [im-not-ai](https://github.com/YoungsikMoon/im-not-ai)<br><sub>포크</sub> | AI가 쓴 글의 기계적인 표현을 자연스럽게 다듬는 윤문 스킬 |
-| [humanizer-korean](https://github.com/YoungsikMoon/humanizer-korean)<br><sub>포크</sub> | AI 글의 번역투·기계적인 문체를 자연스러운 한국어로 다듬는 스킬 |
 
 </details>
 
@@ -93,15 +97,16 @@
 
 </details>
 
+<a id="tools-agents"></a>
+
 <details>
-<summary><strong>AI 개발 환경·팀 운영</strong> · 8개</summary>
+<summary><strong>AI 개발 환경·팀 운영</strong> · 7개</summary>
 
 AI 코딩 에이전트를 실행하고 작업·역할·예산과 개발 환경을 관리할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [oh-my-hermes](https://github.com/YoungsikMoon/oh-my-hermes)<br><sub>포크</sub> | Hermes Agent의 모델·스킬 선택, 병렬 작업, 결과 검증과 프로젝트 기억을 관리하는 도구 |
-| [harness2](https://github.com/YoungsikMoon/harness2)<br><sub>포크</sub> | 실행 결과로 프롬프트·도구·메모리·스킬 구성을 반복 개선하는 AI 에이전트 연구 프레임워크 |
 | [herdr-web-ui](https://github.com/YoungsikMoon/herdr-web-ui)<br><sub>포크</sub> | 터미널의 Claude Code 에이전트를 웹·모바일에서 관리하는 herdr 플러그인 |
 | [orca-orchestration-dev](https://github.com/YoungsikMoon/orca-orchestration-dev)<br><sub>포크</sub> | 감독형 멀티 에이전트로 웹·앱 기능 개발을 조율하는 Claude 스킬 |
 | [bbarit-terminal-opensource](https://github.com/YoungsikMoon/bbarit-terminal-opensource)<br><sub>포크</sub> | 터미널·AI CLI·편집기·브라우저·에이전트 작업을 한곳에서 관리하는 데스크톱 AI 개발 환경 |
@@ -112,43 +117,79 @@ AI 코딩 에이전트를 실행하고 작업·역할·예산과 개발 환경�
 </details>
 
 <details>
-<summary><strong>코딩 스킬·활용 가이드</strong> · 7개</summary>
+<summary><strong>에이전트 스킬 설치·관리</strong> · 1개</summary>
 
-AI 코딩 도구를 익히고 스킬·템플릿으로 작업 흐름을 확장할 때.
+필요한 에이전트 스킬을 찾아 설치하고 설치 상태를 관리할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [skills](https://github.com/YoungsikMoon/skills)<br><sub>포크</sub> | npx skills로 AI 에이전트 스킬을 설치하고 관리하는 도구 |
+
+</details>
+
+<details>
+<summary><strong>AI 코딩 작업 흐름·템플릿</strong> · 2개</summary>
+
+계획·구현·테스트·리뷰 절차와 문서·산출물의 틀을 개발 작업에 적용할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
 | [ECC](https://github.com/YoungsikMoon/ECC)<br><sub>포크</sub> | Claude Code·Codex 등의 계획·테스트·리뷰·기억·보안 점검을 돕는 에이전트와 스킬 모음 |
 | [vive-md](https://github.com/YoungsikMoon/vive-md)<br><sub>포크</sub> | CLAUDE.md 템플릿과 웹 개발·보안·디자인 시스템의 단계별 산출물 모음 |
-| [codex-101](https://github.com/YoungsikMoon/codex-101)<br><sub>포크</sub> | OpenAI Codex의 사용법과 작업 흐름을 정리한 한국어·영어 가이드 |
-| [learn-harness-engineering](https://github.com/YoungsikMoon/learn-harness-engineering)<br><sub>포크</sub> | AI 코딩 에이전트의 실행환경·상태 관리·검증·제어를 실습으로 익히는 하네스 엔지니어링 입문 과정 |
-| [claude-code-tips](https://github.com/YoungsikMoon/claude-code-tips)<br><sub>포크</sub> | 작업 효율·상태 표시·다른 모델 연동·컨테이너 실행 등 실전 팁과 플러그인 |
-| [vibe-coding-news](https://github.com/YoungsikMoon/vibe-coding-news)<br><sub>포크</sub> | AI 코딩 도구의 최신 소식·릴리스를 출처와 함께 정리하고 SNS 글 초안을 만드는 에이전트 스킬 |
 
 </details>
 
 <details>
-<summary><strong>브라우저·데스크톱 자동화</strong> · 3개</summary>
+<summary><strong>에이전트 지식·기억 관리</strong> · 1개</summary>
 
-웹페이지와 데스크톱 프로그램을 에이전트나 CLI로 조작할 때.
+문서·표·파일과 작업 기록을 연결해 에이전트가 지속적으로 참고할 지식을 관리할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
-| [CLI-Anything](https://github.com/YoungsikMoon/CLI-Anything)<br><sub>포크</sub> | 기존 소프트웨어를 AI 에이전트가 조작할 수 있는 CLI로 연결하는 도구 |
-| [Stagehand](https://github.com/YoungsikMoon/stagehand)<br><sub>포크</sub> | 자연어로 웹페이지를 조작하고 구조화된 데이터를 추출하는 브라우저 자동화 SDK |
-| [agent-desktop](https://github.com/YoungsikMoon/agent-desktop)<br><sub>포크</sub> | 운영체제의 접근성 트리로 화면 요소를 읽고 AI 에이전트가 데스크톱 앱을 조작하도록 연결하는 CLI·라이브러리 |
+| [akb](https://github.com/YoungsikMoon/akb)<br><sub>포크</sub> | 문서·표·파일을 URI 그래프로 연결해 AI 에이전트에 제공하는 지식 저장소·MCP |
+
+</details>
+
+<a id="tools-code"></a>
+
+<details>
+<summary><strong>코드 검색·구조·변경 영향 분석</strong> · 5개</summary>
+
+필요한 코드를 찾고 코드와 관련 문서의 연결·의존성·변경 영향을 파악할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [semble](https://github.com/YoungsikMoon/semble)<br><sub>포크</sub> | 자연어로 필요한 코드만 찾아 에이전트의 읽기 범위와 토큰 사용을 줄이는 CLI·MCP |
+| [Cascade](https://github.com/YoungsikMoon/Cascade)<br><sub>포크</sub> | 화면부터 DB 컬럼까지 연결해 코드 변경 영향 범위를 추적하는 지식 그래프·MCP |
+| [GitNexus](https://github.com/YoungsikMoon/GitNexus)<br><sub>포크</sub> | 브라우저에서 저장소·ZIP을 지식 그래프로 만들고 Graph RAG로 코드를 탐색하는 도구 |
+| [graphify](https://github.com/YoungsikMoon/graphify)<br><sub>포크</sub> | 코드·문서·SQL 스키마·설정·PDF를 검색 가능한 지식 그래프로 정리하는 AI 코딩 에이전트 스킬 |
+| [codemap](https://github.com/YoungsikMoon/codemap)<br><sub>포크</sub> | 코드 구조·파일 의존성·변경 영향을 한 장의 인터랙티브 HTML 지도로 탐색하는 도구·AI 스킬 |
 
 </details>
 
 <details>
-<summary><strong>브라우저 디버깅·성능 분석</strong> · 1개</summary>
+<summary><strong>코드 해설·튜토리얼 생성</strong> · 2개</summary>
 
-웹페이지의 오류·네트워크 요청·실행 성능을 조사하고 개선할 때.
+낯선 코드베이스의 구조와 동작을 설명하는 학습·온보딩 문서를 만들 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
-| [chrome-devtools-mcp](https://github.com/YoungsikMoon/chrome-devtools-mcp)<br><sub>포크</sub> | AI 에이전트가 Chrome을 조작하고 네트워크·콘솔·성능 추적을 분석하도록 연결하는 MCP·CLI |
+| [PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/YoungsikMoon/PocketFlow-Tutorial-Codebase-Knowledge)<br><sub>포크</sub> | 코드베이스를 분석해 구조와 동작을 설명하는 튜토리얼을 생성하는 도구 |
+| [code_to_tutorial](https://github.com/YoungsikMoon/code_to_tutorial)<br><sub>포크</sub> | 소스 코드를 이해하기 쉬운 튜토리얼로 정리하는 도구 |
+
+</details>
+
+<details>
+<summary><strong>코드 품질·정형 검증</strong> · 4개</summary>
+
+코드를 검토하고 동시성·상태 전이 등 구현의 정확성을 검증할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [ponytail](https://github.com/YoungsikMoon/ponytail)<br><sub>포크</sub> | 과한 설계를 줄이고 버그·보안·테스트·성능을 점검하는 AI 코딩 스킬 |
+| [agent-formal-verify](https://github.com/YoungsikMoon/agent-formal-verify)<br><sub>포크</sub> | TLA+·Lean 4·Kani로 동시성·상태 전이·Rust 코드의 오류를 검증하는 AI 코딩 스킬 |
+| [proof-skills](https://github.com/YoungsikMoon/proof-skills)<br><sub>포크</sub> | TLA+·Lean 4로 동시성·상태 오류를 재현·수정하고 검증 근거를 남기는 Claude Code 스킬 |
+| [openreview](https://github.com/YoungsikMoon/openreview)<br><sub>포크</sub> | GitHub PR 댓글로 코드 리뷰를 요청하고 인라인 수정 제안을 받는 자가 호스팅 AI 봇 |
 
 </details>
 
@@ -163,34 +204,7 @@ AI 코딩 도구를 익히고 스킬·템플릿으로 작업 흐름을 확장할
 
 </details>
 
-<details>
-<summary><strong>데스크톱 앱 패키징</strong> · 1개</summary>
-
-웹사이트나 웹 빌드 결과물을 Windows·macOS·Linux용 데스크톱 앱으로 배포할 때.
-
-| 도구·자료 | 용도 |
-| --- | --- |
-| [Pake](https://github.com/YoungsikMoon/Pake)<br><sub>포크</sub> | 웹사이트나 웹 빌드 결과물을 가벼운 데스크톱 앱으로 패키징하는 Tauri 기반 CLI |
-
-</details>
-
-<details>
-<summary><strong>코드·문서 검색·구조 이해</strong> · 8개</summary>
-
-필요한 코드와 문서를 찾고, 시스템 구조·변경 영향을 파악할 때.
-
-| 도구·자료 | 용도 |
-| --- | --- |
-| [semble](https://github.com/YoungsikMoon/semble)<br><sub>포크</sub> | 자연어로 필요한 코드만 찾아 에이전트의 읽기 범위와 토큰 사용을 줄이는 CLI·MCP |
-| [Cascade](https://github.com/YoungsikMoon/Cascade)<br><sub>포크</sub> | 화면부터 DB 컬럼까지 연결해 코드 변경 영향 범위를 추적하는 지식 그래프·MCP |
-| [GitNexus](https://github.com/YoungsikMoon/GitNexus)<br><sub>포크</sub> | 브라우저에서 저장소·ZIP을 지식 그래프로 만들고 Graph RAG로 코드를 탐색하는 도구 |
-| [graphify](https://github.com/YoungsikMoon/graphify)<br><sub>포크</sub> | 코드·문서·SQL 스키마·설정·PDF를 검색 가능한 지식 그래프로 정리하는 AI 코딩 에이전트 스킬 |
-| [akb](https://github.com/YoungsikMoon/akb)<br><sub>포크</sub> | 문서·표·파일을 URI 그래프로 연결해 AI 에이전트에 제공하는 지식 저장소·MCP |
-| [PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/YoungsikMoon/PocketFlow-Tutorial-Codebase-Knowledge)<br><sub>포크</sub> | 코드베이스를 분석해 구조와 동작을 설명하는 튜토리얼을 생성하는 도구 |
-| [code_to_tutorial](https://github.com/YoungsikMoon/code_to_tutorial)<br><sub>포크</sub> | 소스 코드를 이해하기 쉬운 튜토리얼로 정리하는 도구 |
-| [codemap](https://github.com/YoungsikMoon/codemap)<br><sub>포크</sub> | 코드 구조·파일 의존성·변경 영향을 한 장의 인터랙티브 HTML 지도로 탐색하는 도구·AI 스킬 |
-
-</details>
+<a id="tools-ui"></a>
 
 <details>
 <summary><strong>UI 설계·디자인 개선</strong> · 6개</summary>
@@ -233,16 +247,39 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 </details>
 
 <details>
-<summary><strong>코드 품질·정형 검증</strong> · 4개</summary>
+<summary><strong>브라우저 디버깅·성능 분석</strong> · 1개</summary>
 
-코드를 검토하고 동시성·상태 전이 등 구현의 정확성을 검증할 때.
+웹페이지의 오류·네트워크 요청·실행 성능을 조사하고 개선할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
-| [ponytail](https://github.com/YoungsikMoon/ponytail)<br><sub>포크</sub> | 과한 설계를 줄이고 버그·보안·테스트·성능을 점검하는 AI 코딩 스킬 |
-| [agent-formal-verify](https://github.com/YoungsikMoon/agent-formal-verify)<br><sub>포크</sub> | TLA+·Lean 4·Kani로 동시성·상태 전이·Rust 코드의 오류를 검증하는 AI 코딩 스킬 |
-| [proof-skills](https://github.com/YoungsikMoon/proof-skills)<br><sub>포크</sub> | TLA+·Lean 4로 동시성·상태 오류를 재현·수정하고 검증 근거를 남기는 Claude Code 스킬 |
-| [openreview](https://github.com/YoungsikMoon/openreview)<br><sub>포크</sub> | GitHub PR 댓글로 코드 리뷰를 요청하고 인라인 수정 제안을 받는 자가 호스팅 AI 봇 |
+| [chrome-devtools-mcp](https://github.com/YoungsikMoon/chrome-devtools-mcp)<br><sub>포크</sub> | AI 에이전트가 Chrome을 조작하고 네트워크·콘솔·성능 추적을 분석하도록 연결하는 MCP·CLI |
+
+</details>
+
+<a id="tools-automation"></a>
+
+<details>
+<summary><strong>브라우저·데스크톱 자동화</strong> · 3개</summary>
+
+웹페이지와 데스크톱 프로그램을 에이전트나 CLI로 조작할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [CLI-Anything](https://github.com/YoungsikMoon/CLI-Anything)<br><sub>포크</sub> | 기존 소프트웨어를 AI 에이전트가 조작할 수 있는 CLI로 연결하는 도구 |
+| [Stagehand](https://github.com/YoungsikMoon/stagehand)<br><sub>포크</sub> | 자연어로 웹페이지를 조작하고 구조화된 데이터를 추출하는 브라우저 자동화 SDK |
+| [agent-desktop](https://github.com/YoungsikMoon/agent-desktop)<br><sub>포크</sub> | 운영체제의 접근성 트리로 화면 요소를 읽고 AI 에이전트가 데스크톱 앱을 조작하도록 연결하는 CLI·라이브러리 |
+
+</details>
+
+<details>
+<summary><strong>데스크톱 앱 패키징</strong> · 1개</summary>
+
+웹사이트나 웹 빌드 결과물을 Windows·macOS·Linux용 데스크톱 앱으로 배포할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [Pake](https://github.com/YoungsikMoon/Pake)<br><sub>포크</sub> | 웹사이트나 웹 빌드 결과물을 가벼운 데스크톱 앱으로 패키징하는 Tauri 기반 CLI |
 
 </details>
 
@@ -258,26 +295,12 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 
 </details>
 
-<details>
-<summary><strong>웹 인증·백엔드·네트워크 학습</strong> · 6개</summary>
-
-인증·서버 개발·HTTP를 예제로 살펴보거나 학습 결과를 확인할 때.
-
-| 도구·자료 | 용도 |
-| --- | --- |
-| [Spring JWT](https://github.com/YoungsikMoon/SpringJWT)<br><sub>학습</sub> | 토큰 기반 인증 흐름 학습 |
-| [Spring Security](https://github.com/YoungsikMoon/SpringSecurity)<br><sub>학습</sub> | 세션 기반 인증 흐름 학습 |
-| [nodejs-nestJS-](https://github.com/YoungsikMoon/nodejs-nestJS-)<br><sub>포크</sub> | Node.js·NestJS 교과서의 예제 소스 코드 |
-| [basic_app1](https://github.com/YoungsikMoon/basic_app1)<br><sub>포크</sub> | Spring Boot 게시판·소셜 로그인·파일 업로드 예제 |
-| [cs-network-http](https://github.com/YoungsikMoon/cs-network-http)<br><sub>포크</sub> | 제로초의 HTTP·네트워크 CS 강의 교안 |
-| [전세버스 서비스 시연](https://www.youtube.com/watch?v=BDou4zE-RDQ)<br><sub>팀 프로젝트 시연</sub> | Java 웹 개발 팀 프로젝트 |
-
-</details>
+<a id="tools-models"></a>
 
 <details>
-<summary><strong>로컬 LLM 실행·추론·RAG</strong> · 5개</summary>
+<summary><strong>로컬 LLM 선택·실행·추론</strong> · 4개</summary>
 
-내 장비에 맞는 모델을 찾고 실행하거나 문서 검색과 생성 모델을 연결할 때.
+내 장비에 맞는 모델을 고르고 로컬 추론 서버나 여러 장비의 추론 환경을 구성할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
@@ -285,7 +308,32 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 | [magnitude](https://github.com/YoungsikMoon/magnitude)<br><sub>포크</sub> | 내 하드웨어에 맞는 로컬 모델을 기존 코딩 에이전트에 연결하는 추론 서버 |
 | [turbo-fieldfare](https://github.com/YoungsikMoon/turbo-fieldfare)<br><sub>포크</sub> | Apple M 시리즈 Mac에서 Gemma 4 26B-A4B의 메모리 사용을 줄여 추론하는 코드 |
 | [Personal-AI-Router](https://github.com/YoungsikMoon/Personal-AI-Router)<br><sub>포크</sub> | 집 안의 여러 기기에 AI 추론 작업을 분배하는 라우터 |
+
+</details>
+
+<details>
+<summary><strong>문서 검색·RAG 서비스 구축</strong> · 1개</summary>
+
+문서 검색 결과를 생성 모델과 연결하는 백엔드를 만들고 검색기·모델 구성을 바꿀 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
 | [OneRAG](https://github.com/YoungsikMoon/OneRAG)<br><sub>포크</sub> | 벡터 DB·LLM·재순위화 모델을 바꿔 연결할 수 있는 검색 증강 생성 서버 |
+
+</details>
+
+<a id="tools-learning"></a>
+
+<details>
+<summary><strong>AI 코딩 도구 학습·활용</strong> · 3개</summary>
+
+AI 코딩 도구의 사용법과 하네스 개념·실전 활용법을 익힐 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [codex-101](https://github.com/YoungsikMoon/codex-101)<br><sub>포크</sub> | OpenAI Codex의 사용법과 작업 흐름을 정리한 한국어·영어 가이드 |
+| [learn-harness-engineering](https://github.com/YoungsikMoon/learn-harness-engineering)<br><sub>포크</sub> | AI 코딩 에이전트의 실행환경·상태 관리·검증·제어를 실습으로 익히는 하네스 엔지니어링 입문 과정 |
+| [claude-code-tips](https://github.com/YoungsikMoon/claude-code-tips)<br><sub>포크</sub> | 작업 효율·상태 표시·다른 모델 연동·컨테이너 실행 등 실전 팁과 플러그인 |
 
 </details>
 
@@ -311,6 +359,22 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 | 도구·자료 | 용도 |
 | --- | --- |
 | [build-your-own-x](https://github.com/YoungsikMoon/build-your-own-x)<br><sub>포크</sub> | 데이터베이스·운영체제·브라우저 등 기술을 직접 구현하며 원리를 익히는 단계별 튜토리얼 모음 |
+
+</details>
+
+<details>
+<summary><strong>웹 인증·백엔드·네트워크 학습</strong> · 6개 · 학습·팀 프로젝트 시연 포함</summary>
+
+인증·서버 개발·HTTP를 예제로 살펴보거나 학습 결과를 확인할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [Spring JWT](https://github.com/YoungsikMoon/SpringJWT)<br><sub>학습</sub> | 토큰 기반 인증 흐름 학습 |
+| [Spring Security](https://github.com/YoungsikMoon/SpringSecurity)<br><sub>학습</sub> | 세션 기반 인증 흐름 학습 |
+| [nodejs-nestJS-](https://github.com/YoungsikMoon/nodejs-nestJS-)<br><sub>포크</sub> | Node.js·NestJS 교과서의 예제 소스 코드 |
+| [basic_app1](https://github.com/YoungsikMoon/basic_app1)<br><sub>포크</sub> | Spring Boot 게시판·소셜 로그인·파일 업로드 예제 |
+| [cs-network-http](https://github.com/YoungsikMoon/cs-network-http)<br><sub>포크</sub> | 제로초의 HTTP·네트워크 CS 강의 교안 |
+| [전세버스 서비스 시연](https://www.youtube.com/watch?v=BDou4zE-RDQ)<br><sub>팀 프로젝트 시연</sub> | Java 웹 개발 팀 프로젝트 |
 
 </details>
 
@@ -351,9 +415,9 @@ CS 기초와 알고리즘을 복습하고 코딩·행동 면접을 준비할 때
 ### 보안과 역공학
 
 <details>
-<summary><strong>보안 감사·침투 테스트·관제</strong> · 7개</summary>
+<summary><strong>보안 감사·침투 테스트</strong> · 6개 · 집필 포함</summary>
 
-서비스의 취약점을 점검하거나 보안 경보·사고 조사와 대응을 관리할 때.
+서비스·코드·의존성의 취약점을 점검하고 공격 가능성과 보완 방법을 확인할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
@@ -363,6 +427,16 @@ CS 기초와 알고리즘을 복습하고 코딩·행동 면접을 준비할 때
 | [PentAGI](https://github.com/YoungsikMoon/pentagi)<br><sub>포크</sub> | AI 에이전트가 보안 도구로 침투 테스트를 계획·수행하고 결과를 보고하는 자가 호스팅 플랫폼 |
 | [Strix](https://github.com/YoungsikMoon/strix)<br><sub>포크</sub> | AI 에이전트가 웹앱·API·코드 취약점을 탐지·재현하고 수정안과 보고서를 만드는 침투 테스트 도구 |
 | [podori](https://github.com/YoungsikMoon/podori)<br><sub>포크</sub> | 취약점·의존성을 점검하고 미끼 파일로 무단 탐색을 탐지하는 AI 코딩 에이전트 스킬 |
+
+</details>
+
+<details>
+<summary><strong>보안 관제·사고 대응</strong> · 1개</summary>
+
+보안 경보를 통합하고 사고 조사·위협 분석·대응 승인과 이력을 관리할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
 | [AiSOC](https://github.com/YoungsikMoon/AiSOC)<br><sub>포크</sub> | 보안 경보를 통합하고 AI로 사고 조사·위협 분석·대응 승인과 이력을 관리하는 자가 호스팅 플랫폼 |
 
 </details>
@@ -459,7 +533,7 @@ APK·DEX의 코드와 리소스를 확인하고 수정한 앱을 다시 빌드�
 ### 문서와 콘텐츠
 
 <details>
-<summary><strong>문서 편집·형식 변환</strong> · 7개</summary>
+<summary><strong>문서 편집·형식 변환</strong> · 7개 · 개인 구현 포함</summary>
 
 HWP·HWPX·Office 문서를 다루거나 웹 편집 내용을 PDF로 내보낼 때.
 
@@ -472,6 +546,29 @@ HWP·HWPX·Office 문서를 다루거나 웹 편집 내용을 PDF로 내보낼 �
 | [HOP](https://github.com/YoungsikMoon/hop)<br><sub>포크</sub> | HWP·HWPX 문서 열기·편집과 PDF 내보내기·인쇄를 지원하는 데스크톱 앱 |
 | [markitdown](https://github.com/YoungsikMoon/markitdown)<br><sub>포크</sub> | Office 등 여러 파일 형식을 Markdown으로 변환하는 Python 도구 |
 | [genoffice](https://github.com/YoungsikMoon/genoffice)<br><sub>포크</sub> | AI 에이전트를 내장한 Word·Excel·PowerPoint·PDF·Markdown 편집 앱 |
+
+</details>
+
+<details>
+<summary><strong>글쓰기·한국어 문체 개선</strong> · 2개</summary>
+
+AI가 작성한 글의 번역투·기계적인 표현을 다듬고 자연스러운 문장으로 고칠 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [im-not-ai](https://github.com/YoungsikMoon/im-not-ai)<br><sub>포크</sub> | AI가 쓴 글의 기계적인 표현을 자연스럽게 다듬는 윤문 스킬 |
+| [humanizer-korean](https://github.com/YoungsikMoon/humanizer-korean)<br><sub>포크</sub> | AI 글의 번역투·기계적인 문체를 자연스러운 한국어로 다듬는 스킬 |
+
+</details>
+
+<details>
+<summary><strong>기술 뉴스 수집·SNS 초안</strong> · 1개</summary>
+
+AI 코딩 도구의 소식·릴리스를 출처와 함께 정리하고 SNS 글 초안을 만들 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [vibe-coding-news](https://github.com/YoungsikMoon/vibe-coding-news)<br><sub>포크</sub> | AI 코딩 도구의 최신 소식·릴리스를 출처와 함께 정리하고 SNS 글 초안을 만드는 에이전트 스킬 |
 
 </details>
 
@@ -504,7 +601,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 </details>
 
 <details>
-<summary><strong>음성 인식·받아쓰기</strong> · 3개</summary>
+<summary><strong>음성 인식·받아쓰기</strong> · 3개 · 팀 연구 포함</summary>
 
 말을 텍스트로 입력하거나 음성 인식 모델과 데이터를 연구할 때.
 
@@ -530,7 +627,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 </details>
 
 <details>
-<summary><strong>영상 다운로드·재생</strong> · 2개</summary>
+<summary><strong>영상 다운로드·재생</strong> · 2개 · 확장 개발 포함</summary>
 
 온라인 영상을 내려받아 정리하거나 저장된 동영상을 재생할 때.
 
@@ -544,26 +641,46 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 ### 업무와 서비스
 
 <details>
-<summary><strong>국내 서비스 연동·공공 상담</strong> · 2개</summary>
+<summary><strong>국내 서비스 연동·자동화</strong> · 1개</summary>
 
-국내 서비스 기능을 연결하거나 공공기관 상담 서비스를 살펴볼 때.
+예약·조회·메시지 등 국내 서비스의 작업을 에이전트에 연결할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [k-skill](https://github.com/YoungsikMoon/k-skill)<br><sub>포크</sub> | 기차·야구·카카오톡·한글 문서·미세먼지 등 한국 서비스용 에이전트 스킬 모음 |
-| [Gov-chat-bot](https://github.com/YoungsikMoon/Gov-chat-bot)<br><sub>포크</sub> | 공공기관용 카카오톡 상담 챗봇 |
 
 </details>
 
 <details>
-<summary><strong>법령·약관·지원사업</strong> · 3개</summary>
+<summary><strong>고객 상담·FAQ 챗봇 구축</strong> · 1개</summary>
 
-법령과 판례를 조회하고 서비스 정책 초안·지원사업 정보를 정리할 때.
+공공기관·기업·매장의 상담 채널에 FAQ·문서 기반 자동 답변을 제공할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [Gov-chat-bot](https://github.com/YoungsikMoon/Gov-chat-bot)<br><sub>포크</sub> | 공공기관·기업·매장의 FAQ·문서 기반 상담을 카카오톡·홈페이지 위젯으로 제공하는 챗봇 플랫폼 |
+
+</details>
+
+<details>
+<summary><strong>법령 조회·서비스 약관 작성</strong> · 2개</summary>
+
+법령·판례를 조회하거나 서비스의 개인정보처리방침·이용약관 초안을 작성할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [korean-law-mcp](https://github.com/YoungsikMoon/korean-law-mcp)<br><sub>포크</sub> | 한국 법령·판례·조례·해석을 조회하는 MCP 서버·CLI |
 | [korean-privacy-terms](https://github.com/YoungsikMoon/korean-privacy-terms)<br><sub>포크</sub> | 한국 서비스용 개인정보처리방침·이용약관 초안을 생성하는 Claude Code 스킬 |
+
+</details>
+
+<details>
+<summary><strong>소상공인 지원사업 탐색</strong> · 1개</summary>
+
+사업자 조건에 맞는 지원사업과 신청 요건·마감일을 찾아 정리할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
 | [sole-search](https://github.com/YoungsikMoon/sole-search)<br><sub>포크</sub> | 소상공인 지원사업을 수집하고 사업자 조건에 맞는 신청 후보를 찾는 에이전트 스킬 |
 
 </details>
@@ -595,7 +712,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 </details>
 
 <details>
-<summary><strong>파일 정리</strong> · 1개</summary>
+<summary><strong>파일 정리</strong> · 1개 · 개인 구현 포함</summary>
 
 규칙과 미리보기를 이용해 파일을 분류하고 정리 작업을 되돌릴 때.
 
@@ -642,6 +759,17 @@ G-code 경로를 시뮬레이션하거나 CNC 컨트롤러 연동 도구를 살�
 </details>
 
 <details>
+<summary><strong>에이전트 평가·실행 구성 개선</strong> · 1개</summary>
+
+에이전트의 실행 결과를 평가하고 프롬프트·도구·기억·스킬 구성을 반복 개선할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [harness2](https://github.com/YoungsikMoon/harness2)<br><sub>포크</sub> | 실행 결과로 프롬프트·도구·메모리·스킬 구성을 반복 개선하는 AI 에이전트 연구 프레임워크 |
+
+</details>
+
+<details>
 <summary><strong>AI 시스템 프롬프트 연구</strong> · 1개</summary>
 
 AI 서비스의 시스템 프롬프트와 도구·스킬 구성을 비교·연구할 때.
@@ -653,7 +781,7 @@ AI 서비스의 시스템 프롬프트와 도구·스킬 구성을 비교·연�
 </details>
 
 <details>
-<summary><strong>텍스트 분석·NLP</strong> · 2개</summary>
+<summary><strong>텍스트 분석·NLP</strong> · 2개 · 연구 노트·팀 연구 포함</summary>
 
 텍스트를 수집·전처리하고 표현·분류·토픽 모델링을 연구할 때.
 
@@ -665,7 +793,7 @@ AI 서비스의 시스템 프롬프트와 도구·스킬 구성을 비교·연�
 </details>
 
 <details>
-<summary><strong>컴퓨터 비전·객체 추적·3D</strong> · 7개</summary>
+<summary><strong>컴퓨터 비전·객체 추적·3D</strong> · 7개 · 팀 연구·개인 실험 포함</summary>
 
 이미지·영상 모델을 실험하거나 사람·객체 추적과 3D 복원을 살펴볼 때.
 
@@ -682,7 +810,7 @@ AI 서비스의 시스템 프롬프트와 도구·스킬 구성을 비교·연�
 </details>
 
 <details>
-<summary><strong>금융·시장 데이터 분석</strong> · 2개</summary>
+<summary><strong>금융·시장 데이터 분석</strong> · 2개 · 팀 연구 포함</summary>
 
 주가·뉴스를 분석하거나 투자 전략을 조사하고 백테스트할 때.
 
