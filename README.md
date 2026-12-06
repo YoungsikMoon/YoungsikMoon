@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **150개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **152개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.03**
+목록 기준: **2026.12.06**
 
 ### 기획과 개발
 
@@ -455,6 +455,17 @@ AI 에이전트에 REA·Ghidra·IDA의 분석 기능을 연결할 때.
 </details>
 
 <details>
+<summary><strong>소프트웨어 분석·재구현</strong> · 1개</summary>
+
+웹·앱·게임의 화면과 동작을 분석하고 유사 기능의 새 프로젝트를 구현·비교할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [craft-anything](https://github.com/YoungsikMoon/craft-anything)<br><sub>포크</sub> | 웹·앱·게임을 분석하고 AI 에이전트로 새 프로젝트를 구현·비교하는 Rust 기반 초기 알파 도구 |
+
+</details>
+
+<details>
 <summary><strong>실행 파일·바이너리 분석</strong> · 8개</summary>
 
 실행 흐름·메모리·파일 구조를 조사하고 디버깅할 때.
@@ -573,7 +584,7 @@ AI 코딩 도구의 소식·릴리스를 출처와 함께 정리하고 SNS 글 �
 </details>
 
 <details>
-<summary><strong>PDF 구조 분석·OCR</strong> · 3개</summary>
+<summary><strong>PDF 구조 분석·OCR</strong> · 4개</summary>
 
 PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추출할 때.
 
@@ -582,6 +593,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 | [opendataloader-pdf](https://github.com/YoungsikMoon/opendataloader-pdf)<br><sub>포크</sub> | PDF를 AI 처리용 데이터로 파싱하고 문서 접근성 자동화를 지원하는 도구 |
 | [pdf-inspector](https://github.com/YoungsikMoon/pdf-inspector)<br><sub>포크</sub> | 텍스트·스캔 PDF를 구분하고 문서를 검사·분류·추출하는 Rust 라이브러리 |
 | [GLM-OCR](https://github.com/YoungsikMoon/GLM-OCR)<br><sub>포크</sub> | 문서 이미지에서 텍스트와 내용을 추출하는 GLM 기반 OCR 모델 |
+| [surya](https://github.com/YoungsikMoon/surya)<br><sub>포크</sub> | 문서 이미지·PDF의 다국어 텍스트, 레이아웃·읽기 순서·표를 추출하는 문서 분석 도구 |
 
 </details>
 
