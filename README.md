@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **152개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **153개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.06**
+목록 기준: **2026.12.08**
 
 ### 기획과 개발
 
@@ -207,7 +207,7 @@ AI 코딩 에이전트를 실행하고 작업·역할·예산과 개발 환경�
 <a id="tools-ui"></a>
 
 <details>
-<summary><strong>UI 설계·디자인 개선</strong> · 6개</summary>
+<summary><strong>UI 설계·디자인 개선</strong> · 7개</summary>
 
 웹·앱 화면의 레이아웃·타이포그래피·접근성·인터랙션을 설계하거나 개선할 때.
 
@@ -219,6 +219,7 @@ AI 코딩 에이전트를 실행하고 작업·역할·예산과 개발 환경�
 | [emilkowalski-skills](https://github.com/YoungsikMoon/emilkowalski-skills)<br><sub>포크</sub> | UI 애니메이션의 곡선·속도·성능과 인터랙션을 설계·검토하는 에이전트 스킬 모음 |
 | [jakubkrehel-skills](https://github.com/YoungsikMoon/jakubkrehel-skills)<br><sub>포크</sub> | 화면의 타이포그래피·색상·레이아웃·접근성·문구를 점검·개선하는 에이전트 스킬 모음 |
 | [unslop](https://github.com/YoungsikMoon/unslop)<br><sub>포크</sub> | AI 화면의 획일적인 구성을 진단하고 제품 맥락에 맞춰 디자인을 단계별로 개선하는 에이전트 스킬 |
+| [awesome-design-md](https://github.com/YoungsikMoon/awesome-design-md)<br><sub>포크</sub> | 실제 웹사이트의 색상·타이포그래피·레이아웃 규칙을 DESIGN.md로 정리한 AI UI 생성용 자료 모음 |
 
 </details>
 
