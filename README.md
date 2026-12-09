@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **153개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **156개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.08**
+목록 기준: **2026.12.09**
 
 ### 기획과 개발
 
@@ -299,7 +299,7 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 <a id="tools-models"></a>
 
 <details>
-<summary><strong>로컬 LLM 선택·실행·추론</strong> · 4개</summary>
+<summary><strong>로컬 LLM 선택·실행·추론</strong> · 5개</summary>
 
 내 장비에 맞는 모델을 고르고 로컬 추론 서버나 여러 장비의 추론 환경을 구성할 때.
 
@@ -309,6 +309,7 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 | [magnitude](https://github.com/YoungsikMoon/magnitude)<br><sub>포크</sub> | 내 하드웨어에 맞는 로컬 모델을 기존 코딩 에이전트에 연결하는 추론 서버 |
 | [turbo-fieldfare](https://github.com/YoungsikMoon/turbo-fieldfare)<br><sub>포크</sub> | Apple M 시리즈 Mac에서 Gemma 4 26B-A4B의 메모리 사용을 줄여 추론하는 코드 |
 | [Personal-AI-Router](https://github.com/YoungsikMoon/Personal-AI-Router)<br><sub>포크</sub> | 집 안의 여러 기기에 AI 추론 작업을 분배하는 라우터 |
+| [Strata](https://github.com/YoungsikMoon/Strata)<br><sub>포크</sub> | 개인 PC에서 AI 모델을 실행하고 채팅·코딩 도구에 연결하는 추론 엔진·데스크톱 앱 |
 
 </details>
 
@@ -640,6 +641,17 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 </details>
 
 <details>
+<summary><strong>3D 형상 모델링·CAD 출력</strong> · 1개</summary>
+
+3D 부품·형상을 코드로 만들고 메시·CAD 파일·기술 도면으로 내보낼 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [sculta](https://github.com/YoungsikMoon/sculta)<br><sub>포크</sub> | AI 에이전트가 3D 형상을 모델링하고 CAD·메시 파일과 미리보기·도면을 출력하는 Rust 엔진 |
+
+</details>
+
+<details>
 <summary><strong>영상 다운로드·재생</strong> · 2개 · 확장 개발 포함</summary>
 
 온라인 영상을 내려받아 정리하거나 저장된 동영상을 재생할 때.
@@ -713,7 +725,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 </details>
 
 <details>
-<summary><strong>교육 서비스·학습 콘텐츠</strong> · 2개</summary>
+<summary><strong>교육 서비스·학습 콘텐츠</strong> · 3개</summary>
 
 온라인 교육 서비스를 구축하거나 강의·퀴즈·학습 콘텐츠를 만들 때.
 
@@ -721,6 +733,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 | --- | --- |
 | [edu-platform](https://github.com/YoungsikMoon/edu-platform)<br><sub>포크</sub> | Next.js·Prisma·MySQL 기반 온라인 교육 서비스 프레임워크 |
 | [OpenMAIC](https://github.com/YoungsikMoon/OpenMAIC)<br><sub>포크</sub> | 주제나 문서로 AI 교사·학생, 슬라이드·퀴즈·시뮬레이션을 생성하는 플랫폼 |
+| [Game-Anything](https://github.com/YoungsikMoon/Game-Anything)<br><sub>포크</sub> | 학습 주제를 대화형 브라우저 게임으로 만들고 플레이·검증·AI 에이전트 훈련을 지원하는 도구 |
 
 </details>
 
