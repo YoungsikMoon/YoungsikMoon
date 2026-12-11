@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **156개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **159개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.09**
+목록 기준: **2026.12.11**
 
 ### 기획과 개발
 
@@ -117,13 +117,14 @@ AI 코딩 에이전트를 실행하고 작업·역할·예산과 개발 환경�
 </details>
 
 <details>
-<summary><strong>에이전트 스킬 설치·관리</strong> · 1개</summary>
+<summary><strong>에이전트 스킬·플러그인 설치·관리</strong> · 2개</summary>
 
-필요한 에이전트 스킬을 찾아 설치하고 설치 상태를 관리할 때.
+필요한 에이전트 스킬이나 플러그인을 찾아 설치하고 설치 상태를 관리할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [skills](https://github.com/YoungsikMoon/skills)<br><sub>포크</sub> | npx skills로 AI 에이전트 스킬을 설치하고 관리하는 도구 |
+| [plugins](https://github.com/YoungsikMoon/plugins)<br><sub>포크</sub> | 개발 도구와 업무 서비스를 연결하는 공식 Cursor 플러그인과 플러그인 명세 모음 |
 
 </details>
 
@@ -231,6 +232,17 @@ React 앱의 화면을 일관된 컴포넌트와 테마로 구현할 때.
 | 도구·자료 | 용도 |
 | --- | --- |
 | [astryx](https://github.com/YoungsikMoon/astryx)<br><sub>포크</sub> | 접근성 컴포넌트·테마·템플릿·CLI를 제공하는 React 디자인 시스템 |
+
+</details>
+
+<details>
+<summary><strong>Salesforce 앱 개발</strong> · 1개</summary>
+
+Salesforce에서 업무 앱의 화면과 로직, 자동화 흐름을 구현할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [sf-skills](https://github.com/YoungsikMoon/sf-skills)<br><sub>포크</sub> | Apex·Flow·Lightning 앱 개발을 돕는 에이전트 스킬·플러그인·예제 모음 |
 
 </details>
 
@@ -417,7 +429,7 @@ CS 기초와 알고리즘을 복습하고 코딩·행동 면접을 준비할 때
 ### 보안과 역공학
 
 <details>
-<summary><strong>보안 감사·침투 테스트</strong> · 6개 · 집필 포함</summary>
+<summary><strong>보안 감사·침투 테스트</strong> · 7개 · 집필 포함</summary>
 
 서비스·코드·의존성의 취약점을 점검하고 공격 가능성과 보완 방법을 확인할 때.
 
@@ -429,6 +441,7 @@ CS 기초와 알고리즘을 복습하고 코딩·행동 면접을 준비할 때
 | [PentAGI](https://github.com/YoungsikMoon/pentagi)<br><sub>포크</sub> | AI 에이전트가 보안 도구로 침투 테스트를 계획·수행하고 결과를 보고하는 자가 호스팅 플랫폼 |
 | [Strix](https://github.com/YoungsikMoon/strix)<br><sub>포크</sub> | AI 에이전트가 웹앱·API·코드 취약점을 탐지·재현하고 수정안과 보고서를 만드는 침투 테스트 도구 |
 | [podori](https://github.com/YoungsikMoon/podori)<br><sub>포크</sub> | 취약점·의존성을 점검하고 미끼 파일로 무단 탐색을 탐지하는 AI 코딩 에이전트 스킬 |
+| [Decepticon](https://github.com/YoungsikMoon/Decepticon)<br><sub>포크</sub> | 레드팀의 보안 평가 과정을 자동화하는 AI 에이전트 프로젝트 |
 
 </details>
 
