@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **159개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **163개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.11**
+목록 기준: **2026.12.12**
 
 ### 기획과 개발
 
@@ -100,19 +100,32 @@
 <a id="tools-agents"></a>
 
 <details>
-<summary><strong>AI 개발 환경·팀 운영</strong> · 7개</summary>
+<summary><strong>AI 개발 환경·에이전트 실행</strong> · 5개</summary>
 
-AI 코딩 에이전트를 실행하고 작업·역할·예산과 개발 환경을 관리할 때.
+코딩 에이전트를 실행하고 터미널·편집기·작업공간 등 개발 환경을 관리할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
 | [oh-my-hermes](https://github.com/YoungsikMoon/oh-my-hermes)<br><sub>포크</sub> | Hermes Agent의 모델·스킬 선택, 병렬 작업, 결과 검증과 프로젝트 기억을 관리하는 도구 |
 | [herdr-web-ui](https://github.com/YoungsikMoon/herdr-web-ui)<br><sub>포크</sub> | 터미널의 Claude Code 에이전트를 웹·모바일에서 관리하는 herdr 플러그인 |
-| [orca-orchestration-dev](https://github.com/YoungsikMoon/orca-orchestration-dev)<br><sub>포크</sub> | 감독형 멀티 에이전트로 웹·앱 기능 개발을 조율하는 Claude 스킬 |
 | [bbarit-terminal-opensource](https://github.com/YoungsikMoon/bbarit-terminal-opensource)<br><sub>포크</sub> | 터미널·AI CLI·편집기·브라우저·에이전트 작업을 한곳에서 관리하는 데스크톱 AI 개발 환경 |
-| [paperclip](https://github.com/YoungsikMoon/paperclip)<br><sub>포크</sub> | AI 에이전트 팀의 업무·역할·승인·예산을 통합 관리하는 플랫폼 |
 | [thinkrail](https://github.com/YoungsikMoon/thinkrail)<br><sub>포크</sub> | pi 코딩 에이전트와 격리 작업공간·명세·편집기·터미널을 통합한 AI 개발 환경 |
 | [open-agents](https://github.com/YoungsikMoon/open-agents)<br><sub>포크</sub> | Vercel의 격리 환경에서 백그라운드 코딩 에이전트를 구축·실행하는 참조 앱 |
+
+</details>
+
+<details>
+<summary><strong>AI 에이전트 팀 운영</strong> · 5개</summary>
+
+여러 에이전트에 역할과 작업을 나누거나 진행 상태와 승인 요청을 확인할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [orca-orchestration-dev](https://github.com/YoungsikMoon/orca-orchestration-dev)<br><sub>포크</sub> | 감독형 멀티 에이전트로 웹·앱 기능 개발을 조율하는 Claude 스킬 |
+| [paperclip](https://github.com/YoungsikMoon/paperclip)<br><sub>포크</sub> | AI 에이전트 팀의 업무·역할·승인·예산을 통합 관리하는 플랫폼 |
+| [claw-empire](https://github.com/YoungsikMoon/claw-empire)<br><sub>포크</sub> | 여러 AI 에이전트에 역할과 작업을 배정하고 가상 사무실에서 협업 상태를 확인하는 도구 |
+| [munder-difflin](https://github.com/YoungsikMoon/munder-difflin)<br><sub>포크</sub> | 여러 AI CLI를 연결해 조사·작성·코딩 작업을 나누고 팀 진행을 관리하는 로컬 데스크톱 앱 |
+| [paperclip-office](https://github.com/YoungsikMoon/paperclip-office)<br><sub>포크</sub> | Paperclip 에이전트의 작업 상태와 인수인계를 시각화하고 대기 중인 요청을 승인·거절하는 플러그인 |
 
 </details>
 
@@ -322,6 +335,17 @@ Salesforce에서 업무 앱의 화면과 로직, 자동화 흐름을 구현할 �
 | [turbo-fieldfare](https://github.com/YoungsikMoon/turbo-fieldfare)<br><sub>포크</sub> | Apple M 시리즈 Mac에서 Gemma 4 26B-A4B의 메모리 사용을 줄여 추론하는 코드 |
 | [Personal-AI-Router](https://github.com/YoungsikMoon/Personal-AI-Router)<br><sub>포크</sub> | 집 안의 여러 기기에 AI 추론 작업을 분배하는 라우터 |
 | [Strata](https://github.com/YoungsikMoon/Strata)<br><sub>포크</sub> | 개인 PC에서 AI 모델을 실행하고 채팅·코딩 도구에 연결하는 추론 엔진·데스크톱 앱 |
+
+</details>
+
+<details>
+<summary><strong>AI 앱 개발 예제</strong> · 1개</summary>
+
+AI API와 SDK를 서비스에 연결할 때 활용할 시작 코드와 구현 예제가 필요할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [claude-quickstarts](https://github.com/YoungsikMoon/claude-quickstarts)<br><sub>포크</sub> | Claude API와 SDK로 고객 지원·데이터 분석·브라우저 자동화 앱을 만드는 예제 모음 |
 
 </details>
 
