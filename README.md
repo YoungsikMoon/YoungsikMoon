@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **163개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **164개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.12**
+목록 기준: **2026.12.14**
 
 ### 기획과 개발
 
@@ -771,6 +771,17 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 | [edu-platform](https://github.com/YoungsikMoon/edu-platform)<br><sub>포크</sub> | Next.js·Prisma·MySQL 기반 온라인 교육 서비스 프레임워크 |
 | [OpenMAIC](https://github.com/YoungsikMoon/OpenMAIC)<br><sub>포크</sub> | 주제나 문서로 AI 교사·학생, 슬라이드·퀴즈·시뮬레이션을 생성하는 플랫폼 |
 | [Game-Anything](https://github.com/YoungsikMoon/Game-Anything)<br><sub>포크</sub> | 학습 주제를 대화형 브라우저 게임으로 만들고 플레이·검증·AI 에이전트 훈련을 지원하는 도구 |
+
+</details>
+
+<details>
+<summary><strong>Windows 프로세스·자원 모니터링</strong> · 1개</summary>
+
+Windows PC의 자원 사용 이력을 살펴보고 프로세스, 파일 점유, 포트 상태를 확인할 때.
+
+| 도구·자료 | 용도 |
+| --- | --- |
+| [Argus](https://github.com/YoungsikMoon/Argus)<br><sub>포크</sub> | 프로세스와 시스템 자원 사용 이력을 확인하고 파일 점유·네트워크 연결을 조사하는 Rust 기반 도구 |
 
 </details>
 
