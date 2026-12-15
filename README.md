@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **164개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **165개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.14**
+목록 기준: **2026.12.15**
 
 ### 기획과 개발
 
@@ -260,7 +260,7 @@ Salesforce에서 업무 앱의 화면과 로직, 자동화 흐름을 구현할 �
 </details>
 
 <details>
-<summary><strong>다이어그램·인포그래픽</strong> · 3개</summary>
+<summary><strong>다이어그램·인포그래픽</strong> · 4개</summary>
 
 구조와 정보를 다이어그램·인터랙티브 그림·인포그래픽으로 설명할 때.
 
@@ -269,6 +269,7 @@ Salesforce에서 업무 앱의 화면과 로직, 자동화 흐름을 구현할 �
 | [Pretty-mermaid-skills](https://github.com/YoungsikMoon/Pretty-mermaid-skills)<br><sub>포크</sub> | Mermaid를 테마가 적용된 SVG·터미널 ASCII로 생성·렌더링하는 에이전트 스킬 |
 | [anatomy](https://github.com/YoungsikMoon/anatomy)<br><sub>포크</sub> | 기계·시스템의 작동 원리를 인터랙티브 SVG·WebGL·3D 그림으로 설명하는 AI 에이전트 스킬 |
 | [octo-design](https://github.com/YoungsikMoon/octo-design)<br><sub>포크</sub> | 채팅으로 카드뉴스·슬라이드·인포그래픽을 만들고 PNG·PDF로 내보내는 macOS 앱 |
+| [archify](https://github.com/YoungsikMoon/archify)<br><sub>포크</sub> | 아이디어·계획·코드 구조를 인터랙티브 HTML 다이어그램이나 한 페이지 설명으로 만드는 에이전트 스킬 |
 
 </details>
 
