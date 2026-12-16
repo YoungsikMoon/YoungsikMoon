@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **165개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **167개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.15**
+목록 기준: **2026.12.16**
 
 ### 기획과 개발
 
@@ -100,7 +100,7 @@
 <a id="tools-agents"></a>
 
 <details>
-<summary><strong>AI 개발 환경·에이전트 실행</strong> · 5개</summary>
+<summary><strong>AI 개발 환경·에이전트 실행</strong> · 6개</summary>
 
 코딩 에이전트를 실행하고 터미널·편집기·작업공간 등 개발 환경을 관리할 때.
 
@@ -111,6 +111,7 @@
 | [bbarit-terminal-opensource](https://github.com/YoungsikMoon/bbarit-terminal-opensource)<br><sub>포크</sub> | 터미널·AI CLI·편집기·브라우저·에이전트 작업을 한곳에서 관리하는 데스크톱 AI 개발 환경 |
 | [thinkrail](https://github.com/YoungsikMoon/thinkrail)<br><sub>포크</sub> | pi 코딩 에이전트와 격리 작업공간·명세·편집기·터미널을 통합한 AI 개발 환경 |
 | [open-agents](https://github.com/YoungsikMoon/open-agents)<br><sub>포크</sub> | Vercel의 격리 환경에서 백그라운드 코딩 에이전트를 구축·실행하는 참조 앱 |
+| [orca](https://github.com/YoungsikMoon/orca)<br><sub>포크</sub> | 코딩 에이전트와 봇을 로컬·원격에서 실행하고 모바일·메신저에서 작업을 이어가는 개발 환경 |
 
 </details>
 
@@ -638,7 +639,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 </details>
 
 <details>
-<summary><strong>음성 합성·복제·더빙</strong> · 5개</summary>
+<summary><strong>음성 합성·복제·더빙</strong> · 6개</summary>
 
 텍스트를 음성으로 만들거나 목소리·언어를 바꿔 콘텐츠를 제작할 때.
 
@@ -649,6 +650,7 @@ PDF의 구조·접근성을 검사하거나 문서 이미지에서 내용을 추
 | [voicebox](https://github.com/YoungsikMoon/voicebox)<br><sub>포크</sub> | 음성 복제·받아쓰기·음성 생성을 위한 오픈소스 음성 작업 앱 |
 | [VoiceStudio](https://github.com/YoungsikMoon/VoiceStudio)<br><sub>포크</sub> | 음성 복제·설계, 영상 더빙, 받아쓰기와 오디오북 제작을 지원하는 앱 |
 | [kekedubing](https://github.com/YoungsikMoon/kekedubing)<br><sub>포크</sub> | 영상의 자동 번역과 음성 더빙을 위한 도구 |
+| [mimvox](https://github.com/YoungsikMoon/mimvox)<br><sub>포크</sub> | 본인 목소리를 기기에서 복제해 다국어 음성을 합성하고 영상을 더빙하는 데스크톱 앱 |
 
 </details>
 
