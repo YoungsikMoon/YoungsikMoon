@@ -60,11 +60,11 @@
 
 ## 도구 모음
 
-필요한 작업에 맞춰 도구와 연구·학습 자료 **168개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
+필요한 작업에 맞춰 도구와 연구·학습 자료 **169개**를 정리했습니다. 묶음을 펼치면 사용 시점과 저장소별 용도를 볼 수 있습니다. 각 항목에 개인 구현·연구·학습·포크 등의 성격을 표시했습니다.
 
 [기획과 개발](#기획과-개발) · [보안과 역공학](#보안과-역공학) · [문서와 콘텐츠](#문서와-콘텐츠) · [업무와 서비스](#업무와-서비스) · [데이터와 연구](#데이터와-연구)
 
-목록 기준: **2026.12.20**
+목록 기준: **2026.12.23**
 
 ### 기획과 개발
 
@@ -116,12 +116,13 @@
 </details>
 
 <details>
-<summary><strong>AI 에이전트 팀 운영</strong> · 5개</summary>
+<summary><strong>AI 에이전트 팀 운영</strong> · 6개 · 개인 구현 포함</summary>
 
 여러 에이전트에 역할과 작업을 나누거나 진행 상태와 승인 요청을 확인할 때.
 
 | 도구·자료 | 용도 |
 | --- | --- |
+| [Oh My Dev Company (OMDC)](https://github.com/YoungsikMoon/oh-my-dev-company) · [다운로드](https://github.com/YoungsikMoon/oh-my-dev-company/releases/latest)<br><sub>개인 구현</sub> | 프로젝트·도메인·채널별로 AI 팀에 업무를 맡기고 검증 결과와 코드 변경을 검토하는 Windows 개발 환경 |
 | [orca-orchestration-dev](https://github.com/YoungsikMoon/orca-orchestration-dev)<br><sub>포크</sub> | 감독형 멀티 에이전트로 웹·앱 기능 개발을 조율하는 Claude 스킬 |
 | [paperclip](https://github.com/YoungsikMoon/paperclip)<br><sub>포크</sub> | AI 에이전트 팀의 업무·역할·승인·예산을 통합 관리하는 플랫폼 |
 | [claw-empire](https://github.com/YoungsikMoon/claw-empire)<br><sub>포크</sub> | 여러 AI 에이전트에 역할과 작업을 배정하고 가상 사무실에서 협업 상태를 확인하는 도구 |
